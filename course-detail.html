@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details | Shehab Academy</title>
+  <meta name="description" content="Detailed course information including curriculum, instructor, reviews and pricing.">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/premium.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html"   data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html" data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="blog.html"    data-i18n-nav="nav_blog">Blog</a></li>
+        <li><a href="pricing.html" data-i18n-nav="nav_pricing">Pricing</a></li>
+        <li><a href="about.html"   data-i18n-nav="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main role="main">
+
+    <!-- HERO — populated by JS -->
+    <div class="course-detail-hero" style="background:linear-gradient(180deg,rgba(255,215,0,0.04) 0%,transparent 100%);">
+      <div class="container">
+        <div class="course-detail-hero-inner">
+
+          <!-- LEFT -->
+          <div class="course-detail-left reveal">
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:20px;font-size:13px;color:var(--muted);">
+              <a href="index.html"   style="color:var(--primary);text-decoration:none;">Home</a> ›
+              <a href="courses.html" style="color:var(--primary);text-decoration:none;" data-i18n-nav="nav_courses">Courses</a> ›
+              <span id="detail-breadcrumb">Course</span>
+            </div>
+
+            <span class="course-category-tag" id="detail-category">Loading…</span>
+            <h1 class="course-detail-title" id="detail-title">Loading…</h1>
+            <p class="course-detail-subtitle" id="detail-desc">Loading…</p>
+
+            <div class="course-detail-meta" id="detail-meta"></div>
+            <div class="course-detail-badges" id="detail-badges"></div>
+          </div>
+
+          <!-- RIGHT — Sticky Sidebar -->
+          <div class="course-detail-sidebar reveal">
+            <img id="detail-img" src="" alt="Course" class="course-sidebar-thumb" style="display:none">
+            <div class="course-sidebar-body">
+              <div class="course-price">$49 <span class="original">$129</span></div>
+              <a href="pricing.html" class="enroll-btn" data-i18n="enroll_now">Enroll Now</a>
+              <button class="try-btn">Try Free Preview</button>
+              <p style="text-align:center;font-size:12px;color:var(--muted);margin-bottom:20px;">
+                30-Day Money-Back Guarantee
+              </p>
+              <ul class="sidebar-includes">
+                <li><span class="inc-icon">⏳</span> <span id="detail-hours">—</span> hours of video</li>
+                <li><span class="inc-icon">📁</span> Downloadable resources</li>
+                <li><span class="inc-icon">♾️</span> Full lifetime access</li>
+                <li><span class="inc-icon">📱</span> Mobile & desktop</li>
+                <li><span class="inc-icon">🏆</span> Certificate of completion</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT YOU WILL LEARN -->
+    <section style="padding:40px 0;" id="outcomes-wrapper">
+      <div class="container">
+        <h2 class="cd-section-title" data-i18n="what_learn"><span class="icon">🎯</span> What You Will Learn</h2>
+        <div id="outcomes-section" class="outcomes-grid-2"></div>
+      </div>
+    </section>
+
+    <!-- CURRICULUM + SIDEBAR -->
+    <section class="course-content-section">
+      <div class="container content-grid">
+
+        <div class="chapters-box">
+          <h2 class="cd-section-title" data-i18n="course_chapters">
+            <span class="icon">📚</span> Course Chapters
+          </h2>
+          <div id="dynamic-chapters"></div>
+        </div>
+
+        <div class="course-sidebar">
+          <h3 data-i18n="course_includes">Course Includes</h3>
+          <ul id="course-includes-list">
+            <li>✔ Full Lifetime Access</li>
+            <li>✔ Downloadable Resources</li>
+            <li>✔ Projects & Practice</li>
+            <li>✔ Certificate of Completion</li>
+            <li>✔ Mobile & Desktop Access</li>
+          </ul>
+          <a href="pricing.html" class="sidebar-btn" data-i18n="enroll_now">Enroll Now</a>
+
+          <div class="sidebar-section">
+            <h4 data-i18n="requirements">Requirements</h4>
+            <div id="requirements-section"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INSTRUCTOR -->
+    <section style="padding-bottom:60px;">
+      <div class="container">
+        <h2 class="cd-section-title" data-i18n="instructor">
+          <span class="icon">👨‍🏫</span> Your Instructor
+        </h2>
+        <div id="instructor-section"></div>
+      </div>
+    </section>
+
+    <!-- RELATED COURSES -->
+    <section style="padding-bottom:80px;">
+      <div class="container">
+        <h2 class="cd-section-title"><span class="icon">🔗</span> Related Courses</h2>
+        <div id="related-courses" class="related-courses-grid"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="padding:60px 0 80px;background:linear-gradient(180deg,transparent,rgba(255,215,0,0.04) 50%,transparent);text-align:center;">
+      <div class="container" style="max-width:580px;">
+        <h2 style="font-size:2rem;margin-bottom:14px;">Ready to Start?</h2>
+        <p style="color:var(--muted);margin-bottom:28px;">
+          Join thousands of students already learning this course.
+        </p>
+        <a href="pricing.html" class="enroll-btn" style="display:inline-block;width:auto;padding:18px 48px;" data-i18n="enroll_now">
+          Enroll Now
+        </a>
+        <p style="font-size:13px;color:var(--muted);margin-top:14px;">30-Day Money-Back Guarantee</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:14px;">Shehab Academy</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">Building the future of digital education — one learner at a time.</p>
+        <div class="footer-social">
+          <a href="https://twitter.com"  target="_blank" class="footer-social-link">𝕏</a>
+          <a href="https://linkedin.com" target="_blank" class="footer-social-link">in</a>
+          <a href="https://facebook.com" target="_blank" class="footer-social-link">📘</a>
+          <a href="https://youtube.com"  target="_blank" class="footer-social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_learn">Learn</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Courses</a>
+        <a href="pricing.html"      data-i18n-nav="nav_pricing">Pricing</a>
+        <a href="blog.html"         data-i18n-nav="nav_blog">Blog</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Student Reviews</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_platform">Platform</h4>
+        <a href="about.html"  data-i18n-nav="nav_about">About Us</a>
+        <a href="contact.html" data-i18n-nav="nav_contact">Contact</a>
+        <a href="docs.html"   data-i18n-nav="nav_docs">Docs</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_start">Get Started</h4>
+        <a href="courses.html" data-i18n-nav="nav_courses">Browse Courses</a>
+        <a href="pricing.html" data-i18n-nav="nav_pricing">View Plans</a>
+        <a href="contact.html" data-i18n-nav="nav_contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <span data-i18n="footer_rights">© 2025 Shehab Academy. All rights reserved.</span>
+        <span style="color:var(--muted);font-size:13px;">Built with ❤️ for learners worldwide.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/premium.js"></script>
+  <script src="./js/main.js"></script>
+
+  <script>
+    /* Extra: populate related courses after CourseDetail loads */
+    document.addEventListener('DOMContentLoaded', function() {
+      var relGrid = document.getElementById('related-courses');
+      if (relGrid && typeof COURSES_DATA !== 'undefined') {
+        var id = parseInt(new URLSearchParams(window.location.search).get('id'), 10);
+        var related = COURSES_DATA.filter(function(c){ return c.id !== id; }).slice(0, 3);
+        relGrid.innerHTML = related.map(function(c){
+          return '<div class="course-card show" style="cursor:pointer" onclick="location.href=\'course-detail.html?id='+c.id+'\'">' +
+            '<div class="course-image"><img src="'+c.image+'" alt="'+c.title+'" loading="lazy">' +
+            '<span class="course-badge">'+c.level+'</span></div>' +
+            '<div class="course-content"><span class="course-level">'+c.category+'</span>' +
+            '<h3>'+c.title+'</h3>' +
+            '<div class="course-meta"><span>⏳ '+c.hours+'h</span><span>⭐ '+c.rating+'</span></div></div></div>';
+        }).join('');
+      }
+
+      /* Populate detail page dynamic fields */
+      var id2 = parseInt(new URLSearchParams(window.location.search).get('id'), 10);
+      if (isNaN(id2) && typeof COURSES_DATA !== 'undefined') {
+        id2 = COURSES_DATA[0].id;
+      }
+      var course = typeof COURSES_DATA !== 'undefined' ? COURSES_DATA.find(function(c){ return c.id === id2; }) : null;
+      if (course) {
+        var bc = document.getElementById('detail-breadcrumb');
+        var cat = document.getElementById('detail-category');
+        var ttl = document.getElementById('detail-title');
+        var dsc = document.getElementById('detail-desc');
+        var img = document.getElementById('detail-img');
+        var hrs = document.getElementById('detail-hours');
+        var meta = document.getElementById('detail-meta');
+        var bdg  = document.getElementById('detail-badges');
+
+        if (bc)  bc.textContent  = course.title;
+        if (cat) cat.textContent = course.category;
+        if (ttl) ttl.textContent = course.title;
+        if (dsc) dsc.textContent = course.description;
+        if (hrs) hrs.textContent = course.hours;
+        if (img) { img.src = course.image; img.alt = course.title; img.style.display = 'block'; }
+
+        if (meta) meta.innerHTML =
+          '<div class="course-detail-meta-item"><span style="color:var(--neon-gold)">★★★★★</span> <strong>'+course.rating+'</strong> <span>rating</span></div>' +
+          '<div class="course-detail-meta-item">👨‍🎓 <strong>'+course.students.toLocaleString()+'</strong> <span>students</span></div>' +
+          '<div class="course-detail-meta-item">⏳ <strong>'+course.hours+'h</strong></div>' +
+          '<div class="course-detail-meta-item">👨‍🏫 <strong style="color:var(--primary)">'+course.instructor+'</strong></div>';
+
+        if (bdg) bdg.innerHTML =
+          '<span class="detail-badge gold">⭐ Bestseller</span>' +
+          '<span class="detail-badge blue">🔄 Updated 2024</span>' +
+          '<span class="detail-badge">🏆 Certificate</span>';
+
+        /* Chapters */
+        var chapBox = document.getElementById('dynamic-chapters');
+        if (chapBox && course.chapters) {
+          chapBox.innerHTML = course.chapters.map(function(ch, i) {
+            return '<div class="chapter-item">' +
+              '<div class="chapter-left">' +
+              '<span class="play-icon">▶</span>' +
+              '<span class="chapter-title">' + ch.title + '</span>' +
+              '</div>' +
+              '<div class="chapter-right">' +
+              '<span class="chapter-duration">' + ch.duration + '</span>' +
+              '<button class="watch-btn" onclick="VideoPlayer.openVideo(' + JSON.stringify(ch) + ')">Watch</button>' +
+              '</div></div>';
+          }).join('');
+        }
+
+        /* Outcomes */
+        var outSec = document.getElementById('outcomes-section');
+        if (outSec && course.outcomes) {
+          outSec.innerHTML = course.outcomes.map(function(o){
+            return '<div class="outcome-item-2"><span class="check">✓</span> ' + o + '</div>';
+          }).join('');
+        }
+
+        /* Requirements */
+        var reqSec = document.getElementById('requirements-section');
+        if (reqSec && course.requirements) {
+          reqSec.innerHTML = '<ul>' + course.requirements.map(function(r){
+            return '<li style="color:var(--muted);font-size:14px;margin-bottom:8px;">→ ' + r + '</li>';
+          }).join('') + '</ul>';
+        }
+
+        /* Instructor */
+        var instrSec = document.getElementById('instructor-section');
+        if (instrSec) {
+          instrSec.innerHTML =
+            '<div class="instructor-box">' +
+            '<div>' +
+            '<div class="instructor-box-name">' + course.instructor + '</div>' +
+            '<div class="instructor-box-role" style="color:var(--primary);font-size:14px;margin-bottom:12px;">Expert Instructor — Shehab Academy</div>' +
+            '<p class="instructor-box-bio">Experienced educator with 10+ years in the industry. Passionate about making complex concepts accessible to everyone.</p>' +
+            '</div></div>';
+        }
+
+        document.title = course.title + ' | Shehab Academy';
+      }
+    });
+  </script>
+</body>
+</html>

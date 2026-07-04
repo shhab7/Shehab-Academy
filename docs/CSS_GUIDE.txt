@@ -1,0 +1,174 @@
+╔══════════════════════════════════════════════════════════════════╗
+║         SHEHAB ACADEMY — دليل تخصيص التصميم                    ║
+║         الألوان · الخطوط · التأثيرات · أقسام جديدة              ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📁 الملف الذي تعدل فيه:
+   css/style.css — القسم الأول :root { }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 1. تغيير الألوان الرئيسية
+──────────────────────────────
+ابحث في style.css عن:  :root {
+
+الألوان القابلة للتغيير:
+
+  --bg:           #04060f;   ← لون الخلفية الأساسي
+  --primary:      #38BDF8;   ← اللون الأزرق (أزرار، links)
+  --neon-gold:    #FFD700;   ← الذهبي (عناوين، hover)
+  --neon-orange:  #FF6B35;   ← البرتقالي (تدرج الأزرار)
+  --neon-pink:    #FF2D78;   ← الوردي (المدونة، نيون)
+  --neon-cyan:    #00F5FF;   ← السماوي (Contact)
+  --text:         #e2e8f0;   ← لون النصوص
+  --muted:        #64748b;   ← لون النصوص الثانوية
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 ثيمات جاهزة — انسخ والصق في :root
+──────────────────────────────────────
+
+🟢 ثيم أخضر (منصة صحة أو بيئة):
+  --bg:          #020f06;
+  --primary:     #22c55e;
+  --neon-gold:   #84fab0;
+  --neon-orange: #08d4a0;
+  --neon-pink:   #0aff99;
+
+🟣 ثيم بنفسجي (إبداع وتصميم):
+  --bg:          #0a0514;
+  --primary:     #a855f7;
+  --neon-gold:   #c084fc;
+  --neon-orange: #e879f9;
+  --neon-pink:   #f0abfc;
+
+⚪ ثيم فضي داكن (احترافي):
+  --bg:          #0a0a0f;
+  --primary:     #94a3b8;
+  --neon-gold:   #e2e8f0;
+  --neon-orange: #cbd5e1;
+  --neon-pink:   #f1f5f9;
+
+🔵 ثيم بحري (تعليم وتقنية):
+  --bg:          #02080f;
+  --primary:     #38BDF8;
+  --neon-gold:   #7dd3fc;
+  --neon-orange: #0ea5e9;
+  --neon-pink:   #38bdf8;
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔤 2. تغيير الخط
+─────────────────
+في style.css ابحث عن:
+  --font: -apple-system, 'Segoe UI', Arial, sans-serif;
+
+مثال خط Google عربي:
+1. أضف في <head> في كل HTML:
+   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+2. عدّل المتغير:
+   --font: 'Cairo', sans-serif;
+
+خطوط عربية مقترحة:
+  'Cairo'      — حديث وواضح ✅
+  'Tajawal'    — ناعم ومريح
+  'Almarai'    — رسمي
+  'IBM Plex Arabic' — تقني
+
+خطوط إنجليزية مقترحة:
+  'Inter'      — احترافي متوازن ✅
+  'Poppins'    — دافئ ومودرن
+  'Outfit'     — مستقبلي
+  'Space Grotesk' — تقني وجريء
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏷️ 3. تغيير الـ Logo
+──────────────────────
+في كل ملف HTML:
+  <div class="logo">Shehab Academy</div>
+
+لتغيير الاسم:
+  <div class="logo">اسم منصتك</div>
+
+لإضافة صورة:
+  <div class="logo">
+    <img src="assets/logo.png" alt="Logo" height="36">
+    <span>اسم المنصة</span>
+  </div>
+
+لتغيير لون الـ Logo في style.css:
+  .logo {
+    background: linear-gradient(135deg, #اللون1, #اللون2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ 4. تعديل تأثير النيون والـ Solar
+────────────────────────────────────
+الـ Solar background (الهالات الخلفية) في:
+  body::before { background: radial-gradient(...) }
+
+زيادة شدة التأثير:
+  غير الـ opacity من 0.08 إلى 0.15
+
+إيقاف التأثير:
+  body::before { display: none; }
+
+تغيير لون الهالة الأولى (برتقالي):
+  rgba(255,107,53,0.08)  →  rgba(اللون,0.08)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+➕ 5. إضافة section جديد في HTML
+──────────────────────────────────
+مثال: إضافة section "شهادات الطلاب"
+
+في أي ملف HTML:
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2>ماذا يقول طلابنا</h2>
+      </div>
+      <div class="testimonials-grid">
+        <!-- كروت الشهادات هنا -->
+      </div>
+    </div>
+  </section>
+
+في style.css أضف:
+  .section-padding { padding: 80px 0; }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+
+  .testimonial-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    transition: var(--t);
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255,215,0,0.3);
+  }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📐 6. أحجام الـ border-radius (حواف البطاقات)
+───────────────────────────────────────────────
+  --radius:    16px;   ← حواف متوسطة
+  --radius-lg: 24px;   ← حواف كبيرة
+
+لحواف حادة تماماً:  --radius: 4px;
+لحواف دائرية جداً:  --radius: 20px;
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

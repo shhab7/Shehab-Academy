@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete guide to editing content, adding courses, managing languages and deploying.">
+  <meta name="keywords" content="online learning, programming, AI, cybersecurity, web development, coding courses">
+  <meta name="author" content="Shehab Academy">
+  <meta property="og:title" content="Documentation | Shehab Academy">
+  <meta property="og:description" content="Complete guide to editing content, adding courses, managing languages and deploying.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Documentation | Shehab Academy">
+  <title>Documentation | Shehab Academy</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/premium.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+                  <ul class="nav-links">
+        <li><a href="index.html"   data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html" data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="blog.html"    data-i18n-nav="nav_blog">Blog</a></li>
+        <li><a href="pricing.html" data-i18n-nav="nav_pricing">Pricing</a></li>
+        <li><a href="about.html"   data-i18n-nav="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container docs-layout">
+
+    <!-- SIDEBAR -->
+    <nav class="docs-sidebar">
+      <div class="docs-sidebar-title">Getting Started</div>
+      <a class="docs-sidebar-item active" href="#overview">Overview</a>
+      <a class="docs-sidebar-item" href="#structure">Project Structure</a>
+      <a class="docs-sidebar-item" href="#running">Running Locally</a>
+
+      <div class="docs-sidebar-title" style="margin-top:20px;">Content Management</div>
+      <a class="docs-sidebar-item" href="#courses">Editing Courses</a>
+      <a class="docs-sidebar-item" href="#blog">Editing Blog Posts</a>
+      <a class="docs-sidebar-item" href="#instructors">Managing Instructors</a>
+
+      <div class="docs-sidebar-title" style="margin-top:20px;">Customisation</div>
+      <a class="docs-sidebar-item" href="#colors">Colors & Fonts</a>
+      <a class="docs-sidebar-item" href="#languages">Languages & i18n</a>
+      <a class="docs-sidebar-item" href="#rtl">RTL Configuration</a>
+      <a class="docs-sidebar-item" href="#pages">Adding New Pages</a>
+
+      <div class="docs-sidebar-title" style="margin-top:20px;">Deployment</div>
+      <a class="docs-sidebar-item" href="#deploy">Deploying the Site</a>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="docs-content">
+
+      <!-- OVERVIEW -->
+      <section id="overview" style="margin-bottom:60px;">
+        <h1>Shehab Academy — Documentation</h1>
+        <p style="color:var(--muted);font-size:1rem;margin-bottom:24px;">
+          Version 3.0 · Last updated December 2024
+        </p>
+
+        <div class="docs-intro">
+          <p>
+            Welcome to the Shehab Academy template documentation. This guide explains
+            everything you need to edit content, add courses, change colors, manage languages,
+            and deploy your site — <strong>no programming experience required</strong> for most tasks.
+          </p>
+        </div>
+
+        <h2>What's Included</h2>
+        <p>The template ships with <strong>12 HTML pages</strong>, a complete CSS design system, a modular JavaScript architecture, and 4 plain-text guide files in the <code>docs/</code> folder.</p>
+
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0;">
+          <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:16px;font-size:13px;">
+            <div style="font-size:1.5rem;margin-bottom:8px;">📄</div>
+            <div style="font-weight:700;margin-bottom:4px;">12 Pages</div>
+            <div style="color:var(--muted);">Home, Courses, Blog, Dashboard, Certificate, Pricing & more</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:16px;font-size:13px;">
+            <div style="font-size:1.5rem;margin-bottom:8px;">🌍</div>
+            <div style="font-weight:700;margin-bottom:4px;">6 Languages</div>
+            <div style="color:var(--muted);">Arabic, English, French, German, Italian, Chinese</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:16px;font-size:13px;">
+            <div style="font-size:1.5rem;margin-bottom:8px;">⚡</div>
+            <div style="font-weight:700;margin-bottom:4px;">Zero Dependencies</div>
+            <div style="color:var(--muted);">No npm, no build step — open index.html and go</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STRUCTURE -->
+      <section id="structure" style="margin-bottom:60px;">
+        <h2 id="structure">Project Structure</h2>
+        <p>Here is what every file and folder does:</p>
+        <div class="docs-code">
+<span class="code-comment">shehab-academy/</span>
+├── <span class="code-key">index.html</span>          <span class="code-comment">← Homepage</span>
+├── <span class="code-key">courses.html</span>        <span class="code-comment">← Course listing page</span>
+├── <span class="code-key">course.html</span>         <span class="code-comment">← Course player (dynamic)</span>
+├── <span class="code-key">course-detail.html</span>  <span class="code-comment">← Premium course details</span>
+├── <span class="code-key">blog.html</span>           <span class="code-comment">← Blog list + single article</span>
+├── <span class="code-key">dashboard.html</span>      <span class="code-comment">← Student dashboard UI</span>
+├── <span class="code-key">certificate.html</span>    <span class="code-comment">← Printable certificate</span>
+├── <span class="code-key">pricing.html</span>        <span class="code-comment">← Pricing plans</span>
+├── <span class="code-key">testimonials.html</span>   <span class="code-comment">← Student reviews</span>
+├── <span class="code-key">about.html</span>          <span class="code-comment">← About page</span>
+├── <span class="code-key">contact.html</span>        <span class="code-comment">← Contact + form</span>
+├── <span class="code-key">docs.html</span>           <span class="code-comment">← This page</span>
+│
+├── <span class="code-key">css/</span>
+│   ├── <span class="code-string">style.css</span>       <span class="code-comment">← Main design system</span>
+│   └── <span class="code-string">premium.css</span>     <span class="code-comment">← Premium page styles</span>
+│
+├── <span class="code-key">js/</span>
+│   ├── <span class="code-key">data/</span>
+│   │   ├── <span class="code-string">courses.js</span>  <span class="code-comment">← ← EDIT COURSES HERE</span>
+│   │   └── <span class="code-string">blog.js</span>     <span class="code-comment">← ← EDIT BLOG HERE</span>
+│   ├── <span class="code-key">modules/</span>
+│   │   ├── <span class="code-string">i18n.js</span>     <span class="code-comment">← Translation system</span>
+│   │   ├── <span class="code-string">modules.js</span>  <span class="code-comment">← Nav, Grid, Filter, Detail</span>
+│   │   ├── <span class="code-string">blogModule.js</span>
+│   │   └── <span class="code-string">videoPlayer.js</span>
+│   ├── <span class="code-string">main.js</span>         <span class="code-comment">← Page router</span>
+│   └── <span class="code-string">premium.js</span>      <span class="code-comment">← Animations, accordion</span>
+│
+├── <span class="code-key">assets/</span>
+│   └── <span class="code-string">hero-video.mp4</span>  <span class="code-comment">← Place your video here</span>
+│
+└── <span class="code-key">docs/</span>               <span class="code-comment">← Plain-text guides</span>
+        </div>
+      </section>
+
+      <!-- RUNNING -->
+      <section id="running" style="margin-bottom:60px;">
+        <h2>Running Locally</h2>
+        <div class="docs-note warning">
+          <span class="docs-note-icon">⚠️</span>
+          <p>Do not open <code>index.html</code> by double-clicking. The translation API requires an HTTP server. Use one of the methods below.</p>
+        </div>
+
+        <h3>Option 1 — VS Code Live Server (Recommended)</h3>
+        <div class="docs-step">
+          <div class="docs-step-num">1</div>
+          <div class="docs-step-content"><h4>Install VS Code</h4><p>Download from <strong>code.visualstudio.com</strong> — it's free.</p></div>
+        </div>
+        <div class="docs-step">
+          <div class="docs-step-num">2</div>
+          <div class="docs-step-content"><h4>Install Live Server extension</h4><p>In VS Code → Extensions → search "Live Server" → Install.</p></div>
+        </div>
+        <div class="docs-step">
+          <div class="docs-step-num">3</div>
+          <div class="docs-step-content"><h4>Open project folder</h4><p>File → Open Folder → select your <code>shehab-academy</code> folder.</p></div>
+        </div>
+        <div class="docs-step">
+          <div class="docs-step-num">4</div>
+          <div class="docs-step-content"><h4>Click Go Live</h4><p>Bottom right corner of VS Code. Browser opens automatically at <code>http://127.0.0.1:5500</code></p></div>
+        </div>
+
+        <h3 style="margin-top:28px;">Option 2 — Python</h3>
+        <div class="docs-code">
+<span class="code-comment"># In terminal, inside your project folder:</span>
+python -m http.server 3000
+<span class="code-comment"># Then open: http://localhost:3000</span>
+        </div>
+      </section>
+
+      <!-- COURSES -->
+      <section id="courses" style="margin-bottom:60px;">
+        <h2>Editing Courses</h2>
+        <p>All course data lives in one file: <code>js/data/courses.js</code>. Open it in any text editor and edit directly.</p>
+
+        <h3>Adding a New Course</h3>
+        <p>Scroll to the bottom of <code>courses.js</code>, add a comma after the last course, then paste this template:</p>
+        <div class="docs-code">
+{
+  <span class="code-key">id</span>: <span class="code-num">4</span>,                        <span class="code-comment">← unique number</span>
+  <span class="code-key">category</span>: <span class="code-string">'Programming'</span>,     <span class="code-comment">← see categories below</span>
+  <span class="code-key">level</span>: <span class="code-string">'Beginner'</span>,
+  <span class="code-key">title</span>: <span class="code-string">'Your Course Title'</span>,
+  <span class="code-key">description</span>: <span class="code-string">'Short description.'</span>,
+  <span class="code-key">image</span>: <span class="code-string">'https://your-image-url.jpg'</span>,
+  <span class="code-key">instructor</span>: <span class="code-string">'Instructor Name'</span>,
+  <span class="code-key">rating</span>: <span class="code-num">4.8</span>,
+  <span class="code-key">students</span>: <span class="code-num">1000</span>,
+  <span class="code-key">hours</span>: <span class="code-num">20</span>,
+  <span class="code-key">chapters</span>: [
+    {
+      <span class="code-key">title</span>: <span class="code-string">'Chapter 1 Title'</span>,
+      <span class="code-key">duration</span>: <span class="code-string">'15:30'</span>,
+      <span class="code-key">videoId</span>: <span class="code-string">'YouTube_Video_ID'</span>,
+      <span class="code-key">videoUrl</span>: <span class="code-string">'https://youtube.com/watch?v=ID'</span>,
+      <span class="code-key">description</span>: <span class="code-string">'What this chapter covers.'</span>
+    }
+  ]
+}
+        </div>
+
+        <div class="docs-note info">
+          <span class="docs-note-icon">ℹ️</span>
+          <p>The <strong>id</strong> must be a unique number. If you have 4 courses (0,1,2,3), the next one is <strong>4</strong>.</p>
+        </div>
+
+        <h3>Valid Category Values</h3>
+        <div class="docs-code">
+<span class="code-string">'Programming'</span>      <span class="code-comment">← Python, Java, C++</span>
+<span class="code-string">'Web Development'</span>  <span class="code-comment">← HTML, CSS, JS, React</span>
+<span class="code-string">'AI'</span>               <span class="code-comment">← Machine Learning, Deep Learning</span>
+<span class="code-string">'Cyber Security'</span>   <span class="code-comment">← Ethical Hacking, Networking</span>
+<span class="code-string">'Robotics'</span>         <span class="code-comment">← Arduino, IoT</span>
+        </div>
+
+        <h3>Getting the YouTube videoId</h3>
+        <p>From the URL <code>youtube.com/watch?v=<strong>kqtD5dpn9C8</strong></code>, the videoId is the part after <code>?v=</code>.</p>
+      </section>
+
+      <!-- BLOG -->
+      <section id="blog" style="margin-bottom:60px;">
+        <h2>Editing Blog Posts</h2>
+        <p>Blog articles live in <code>js/data/blog.js</code>. The structure is similar to courses.</p>
+
+        <h3>Key Fields</h3>
+        <div class="docs-code">
+{
+  <span class="code-key">id</span>: <span class="code-num">6</span>,
+  <span class="code-key">title</span>: <span class="code-string">'Article Title'</span>,
+  <span class="code-key">excerpt</span>: <span class="code-string">'Short preview shown on cards.'</span>,
+  <span class="code-key">content</span>: <span class="code-string">'Full article text here.'</span>,
+  <span class="code-key">author</span>: <span class="code-string">'Dr. Ahmed Shehab'</span>,
+  <span class="code-key">authorRole</span>: <span class="code-string">'Senior Engineer'</span>,
+  <span class="code-key">authorAvatar</span>: <span class="code-string">'https://photo-url.jpg'</span>,
+  <span class="code-key">date</span>: <span class="code-string">'2025-01-15'</span>,       <span class="code-comment">← YYYY-MM-DD</span>
+  <span class="code-key">category</span>: <span class="code-string">'Programming'</span>,
+  <span class="code-key">readTime</span>: <span class="code-string">'5 min'</span>,
+  <span class="code-key">image</span>: <span class="code-string">'https://image-url.jpg'</span>,
+  <span class="code-key">scheduleNote</span>: <span class="code-string">'📅 Next batch: Jan 20...'</span>,
+  <span class="code-key">comments</span>: []            <span class="code-comment">← initial comments array</span>
+}
+        </div>
+      </section>
+
+      <!-- COLORS -->
+      <section id="colors" style="margin-bottom:60px;">
+        <h2>Colors &amp; Fonts</h2>
+        <p>Open <code>css/style.css</code>. The first section is <code>:root { }</code> — all design tokens are here.</p>
+        <div class="docs-code">
+:root {
+  <span class="code-key">--bg</span>:           <span class="code-string">#04060f</span>;   <span class="code-comment">← background</span>
+  <span class="code-key">--primary</span>:      <span class="code-string">#38BDF8</span>;   <span class="code-comment">← blue buttons, links</span>
+  <span class="code-key">--neon-gold</span>:    <span class="code-string">#FFD700</span>;   <span class="code-comment">← gold accents</span>
+  <span class="code-key">--neon-orange</span>:  <span class="code-string">#FF6B35</span>;   <span class="code-comment">← button gradients</span>
+  <span class="code-key">--neon-pink</span>:    <span class="code-string">#FF2D78</span>;   <span class="code-comment">← blog, testimonials</span>
+  <span class="code-key">--font</span>:          <span class="code-string">'Cairo', sans-serif</span>;
+}
+        </div>
+
+        <div class="docs-note info">
+          <span class="docs-note-icon">💡</span>
+          <p>Change <strong>--primary</strong> to any hex color and the entire template updates instantly. All buttons, links, and highlights use this variable.</p>
+        </div>
+      </section>
+
+      <!-- LANGUAGES -->
+      <section id="languages" style="margin-bottom:60px;">
+        <h2>Adding a New Language</h2>
+        <p>Open <code>js/modules/i18n.js</code>. Find the <code>LANGUAGES</code> array and add your language:</p>
+        <div class="docs-code">
+const LANGUAGES = [
+  <span class="code-comment">// existing languages...</span>
+  { code: <span class="code-string">'es'</span>, name: <span class="code-string">'Español'</span>, flag: <span class="code-string">'🇪🇸'</span>, dir: <span class="code-string">'ltr'</span>, label: <span class="code-string">'ES'</span> },
+];
+        </div>
+
+        <div class="docs-note info">
+          <span class="docs-note-icon">ℹ️</span>
+          <p>Translation is handled automatically by <strong>MyMemory API</strong>. As long as the language code is supported (es, pt, ru, ja, ko, etc.), translation works with no extra setup.</p>
+        </div>
+      </section>
+
+      <!-- RTL -->
+      <section id="rtl" style="margin-bottom:60px;">
+        <h2>RTL Configuration</h2>
+        <p>RTL (Right-to-Left) is handled automatically when a user selects Arabic. The system sets <code>dir="rtl"</code> on the <code>&lt;html&gt;</code> tag. The CSS has RTL overrides built in.</p>
+
+        <p>If you add a new RTL language (Farsi, Hebrew, Urdu), set <code>dir: 'rtl'</code> in the LANGUAGES array:</p>
+        <div class="docs-code">
+{ code: <span class="code-string">'fa'</span>, name: <span class="code-string">'فارسی'</span>, flag: <span class="code-string">'🇮🇷'</span>, dir: <span class="code-string">'rtl'</span>, label: <span class="code-string">'FA'</span> }
+        </div>
+      </section>
+
+      <!-- DEPLOY -->
+      <section id="deploy" style="margin-bottom:60px;">
+        <h2>Deploying the Site</h2>
+
+        <h3>Netlify (Recommended — Free)</h3>
+        <div class="docs-step">
+          <div class="docs-step-num">1</div>
+          <div class="docs-step-content"><h4>Go to netlify.com</h4><p>Create a free account.</p></div>
+        </div>
+        <div class="docs-step">
+          <div class="docs-step-num">2</div>
+          <div class="docs-step-content"><h4>Drag and drop</h4><p>Drag your entire <code>shehab-academy</code> folder onto the Netlify dashboard. Done.</p></div>
+        </div>
+        <div class="docs-step">
+          <div class="docs-step-num">3</div>
+          <div class="docs-step-content"><h4>Get your URL</h4><p>Netlify gives you a free URL instantly: <code>your-site.netlify.app</code>. Connect your custom domain at any time.</p></div>
+        </div>
+
+        <div class="docs-note warning">
+          <span class="docs-note-icon">⚠️</span>
+          <p>Translation requires an internet connection on the live site. It works on any HTTPS hosting. The translated text is cached in the browser after the first visit.</p>
+        </div>
+      </section>
+
+    </div><!-- /docs-content -->
+  </div>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/premium.js"></script>
+
+  <script>
+    /* Active sidebar link on scroll */
+    const sections = document.querySelectorAll('section[id]');
+    const sideLinks = document.querySelectorAll('.docs-sidebar-item');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 140) current = s.id; });
+      sideLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+      });
+    }, { passive: true });
+  </script>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:14px;">Shehab Academy</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">
+          Building the future of digital education — one learner at a time.
+        </p>
+        <div class="footer-social">
+          <a href="https://twitter.com"  target="_blank" class="footer-social-link">𝕏</a>
+          <a href="https://linkedin.com" target="_blank" class="footer-social-link">in</a>
+          <a href="https://facebook.com" target="_blank" class="footer-social-link">📘</a>
+          <a href="https://youtube.com"  target="_blank" class="footer-social-link">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_learn">Learn</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Courses</a>
+        <a href="pricing.html"      data-i18n-nav="nav_pricing">Pricing</a>
+        <a href="blog.html"         data-i18n-nav="nav_blog">Blog</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Student Reviews</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_platform">Platform</h4>
+        <a href="about.html"    data-i18n-nav="nav_about">About Us</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Contact</a>
+        <a href="docs.html"     data-i18n-nav="nav_docs">Documentation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">Student Dashboard</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_start">Get Started</h4>
+        <a href="courses.html"  data-i18n-nav="nav_courses">Browse Courses</a>
+        <a href="pricing.html"  data-i18n-nav="nav_pricing">View Plans</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Book Consultation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">My Dashboard</a>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <span data-i18n="footer_rights">© 2025 Shehab Academy. All rights reserved.</span>
+        <span style="color:var(--muted);font-size:13px;">Built with ❤️ for the next generation of learners.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

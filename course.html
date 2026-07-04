@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course | Shehab Academy</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+                        <ul class="nav-links">
+        <li><a href="index.html"   data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html" data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="blog.html"    data-i18n-nav="nav_blog">Blog</a></li>
+        <li><a href="pricing.html" data-i18n-nav="nav_pricing">Pricing</a></li>
+        <li><a href="about.html"   data-i18n-nav="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- COURSE HERO -->
+  <section class="course-hero">
+    <div class="container course-hero-grid">
+      <div class="course-info">
+        <span class="course-tag"  id="dynamic-course-category"></span>
+        <h1 id="dynamic-course-title"></h1>
+        <p  id="dynamic-course-description"></p>
+        <div class="course-stats"></div>
+        <button class="hero-course-btn" data-i18n="start_learning">Start Learning</button>
+      </div>
+      <div class="course-image-large">
+        <img id="dynamic-course-image" src="" alt="Course Image" style="display:none">
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU WILL LEARN -->
+  <section style="padding:60px 0;">
+    <div class="container">
+      <h2 id="outcomes-title" style="font-size:1.8rem;margin-bottom:28px;" data-i18n="what_learn">What You Will Learn</h2>
+      <div id="outcomes-section" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;"></div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS + SIDEBAR -->
+  <section class="course-content-section">
+    <div class="container content-grid">
+
+      <div class="chapters-box">
+        <h2 id="chapters-title" data-i18n="course_chapters">Course Chapters</h2>
+        <div id="dynamic-chapters"></div>
+      </div>
+
+      <div class="course-sidebar">
+        <h3 id="includes-title" data-i18n="course_includes">Course Includes</h3>
+        <ul id="course-includes-list"></ul>
+        <button class="sidebar-btn" data-i18n="enroll_now">Enroll Now</button>
+
+        <div style="margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.07);">
+          <h4 id="requirements-title" style="font-size:1rem;color:#38BDF8;margin-bottom:12px;"
+              data-i18n="requirements">Requirements</h4>
+          <div id="requirements-section" style="color:#64748b;font-size:0.9rem;line-height:1.8;"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INSTRUCTOR -->
+  <section style="padding-bottom:80px;">
+    <div class="container">
+      <h2 id="instructor-title" style="font-size:1.8rem;margin-bottom:24px;" data-i18n="instructor">Your Instructor</h2>
+      <div id="instructor-section"></div>
+    </div>
+  </section>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/main.js"></script>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:14px;">Shehab Academy</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">
+          Building the future of digital education — one learner at a time.
+        </p>
+        <div class="footer-social">
+          <a href="https://twitter.com"  target="_blank" class="footer-social-link">𝕏</a>
+          <a href="https://linkedin.com" target="_blank" class="footer-social-link">in</a>
+          <a href="https://facebook.com" target="_blank" class="footer-social-link">📘</a>
+          <a href="https://youtube.com"  target="_blank" class="footer-social-link">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_learn">Learn</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Courses</a>
+        <a href="pricing.html"      data-i18n-nav="nav_pricing">Pricing</a>
+        <a href="blog.html"         data-i18n-nav="nav_blog">Blog</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Student Reviews</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_platform">Platform</h4>
+        <a href="about.html"    data-i18n-nav="nav_about">About Us</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Contact</a>
+        <a href="docs.html"     data-i18n-nav="nav_docs">Documentation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">Student Dashboard</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_start">Get Started</h4>
+        <a href="courses.html"  data-i18n-nav="nav_courses">Browse Courses</a>
+        <a href="pricing.html"  data-i18n-nav="nav_pricing">View Plans</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Book Consultation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">My Dashboard</a>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <span data-i18n="footer_rights">© 2025 Shehab Academy. All rights reserved.</span>
+        <span style="color:var(--muted);font-size:13px;">Built with ❤️ for the next generation of learners.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

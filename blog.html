@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Insights, course updates, and learning resources from our expert instructors.">
+  <meta name="keywords" content="online learning, programming, AI, cybersecurity, web development, coding courses">
+  <meta name="author" content="Shehab Academy">
+  <meta property="og:title" content="Blog | Shehab Academy">
+  <meta property="og:description" content="Insights, course updates, and learning resources from our expert instructors.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blog | Shehab Academy">
+  <title>Blog | Shehab Academy</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+                        <ul class="nav-links">
+        <li><a href="index.html"   data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html" data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="blog.html"    data-i18n-nav="nav_blog">Blog</a></li>
+        <li><a href="pricing.html" data-i18n-nav="nav_pricing">Pricing</a></li>
+        <li><a href="about.html"   data-i18n-nav="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BLOG LIST — shown when no ?id in URL -->
+  <div id="blog-list-page">
+    <section class="blog-hero">
+      <div class="container">
+        <span class="small-title">ACADEMY BLOG</span>
+        <h1 data-i18n="blog_title">Academy Blog</h1>
+        <p  data-i18n="blog_sub">Insights, course updates, and learning resources from our instructors.</p>
+      </div>
+    </section>
+    <div class="container">
+      <div id="blog-list" class="blog-grid"></div>
+    </div>
+  </div>
+
+  <!-- BLOG DETAIL — shown when ?id=N in URL -->
+  <div id="blog-detail-page" style="display:none;">
+    <div class="container">
+      <div id="blog-detail-container"></div>
+    </div>
+  </div>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/main.js"></script>
+
+  <script>
+    /* Show correct view based on URL */
+    (function() {
+      const id = new URLSearchParams(window.location.search).get('id');
+      if (id) {
+        document.getElementById('blog-list-page').style.display   = 'none';
+        document.getElementById('blog-detail-page').style.display = 'block';
+      }
+    })();
+  </script>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:14px;">Shehab Academy</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">
+          Building the future of digital education — one learner at a time.
+        </p>
+        <div class="footer-social">
+          <a href="https://twitter.com"  target="_blank" class="footer-social-link">𝕏</a>
+          <a href="https://linkedin.com" target="_blank" class="footer-social-link">in</a>
+          <a href="https://facebook.com" target="_blank" class="footer-social-link">📘</a>
+          <a href="https://youtube.com"  target="_blank" class="footer-social-link">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_learn">Learn</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Courses</a>
+        <a href="pricing.html"      data-i18n-nav="nav_pricing">Pricing</a>
+        <a href="blog.html"         data-i18n-nav="nav_blog">Blog</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Student Reviews</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_platform">Platform</h4>
+        <a href="about.html"    data-i18n-nav="nav_about">About Us</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Contact</a>
+        <a href="docs.html"     data-i18n-nav="nav_docs">Documentation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">Student Dashboard</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_start">Get Started</h4>
+        <a href="courses.html"  data-i18n-nav="nav_courses">Browse Courses</a>
+        <a href="pricing.html"  data-i18n-nav="nav_pricing">View Plans</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Book Consultation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">My Dashboard</a>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <span data-i18n="footer_rights">© 2025 Shehab Academy. All rights reserved.</span>
+        <span style="color:var(--muted);font-size:13px;">Built with ❤️ for the next generation of learners.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

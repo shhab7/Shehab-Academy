@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with the Shehab Academy team. We respond within 24 hours.">
+  <meta name="keywords" content="online learning, programming, AI, cybersecurity, web development, coding courses">
+  <meta name="author" content="Shehab Academy">
+  <meta property="og:title" content="Contact | Shehab Academy">
+  <meta property="og:description" content="Get in touch with the Shehab Academy team. We respond within 24 hours.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact | Shehab Academy">
+  <title>Contact | Shehab Academy</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+                        <ul class="nav-links">
+        <li><a href="index.html"   data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html" data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="blog.html"    data-i18n-nav="nav_blog">Blog</a></li>
+        <li><a href="pricing.html" data-i18n-nav="nav_pricing">Pricing</a></li>
+        <li><a href="about.html"   data-i18n-nav="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-hero">
+    <div class="container">
+      <span class="small-title">GET IN TOUCH</span>
+      <h1 data-i18n="contact_title">Contact Us</h1>
+      <p>Have a question about our courses? Our team responds within 24 hours.</p>
+    </div>
+  </section>
+
+  <section style="padding:0 0 80px;">
+    <div class="container">
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div style="font-size:2rem;">📧</div>
+          <h3>Email</h3>
+          <a href="mailto:hello@shehabacademy.com">hello@shehabacademy.com</a>
+        </div>
+        <div class="contact-card">
+          <div style="font-size:2rem;">📞</div>
+          <h3>Phone</h3>
+          <p>+20 123 456 7890</p>
+        </div>
+        <div class="contact-card">
+          <div style="font-size:2rem;">📍</div>
+          <h3>Location</h3>
+          <p>Cairo, Egypt — Tech District</p>
+        </div>
+        <div class="contact-card">
+          <div style="font-size:2rem;">🕐</div>
+          <h3>Hours</h3>
+          <p>Sun – Thu: 9 AM – 6 PM</p>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div style="max-width:640px;margin:0 auto;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:24px;padding:40px;">
+        <h2 style="margin-bottom:28px;font-size:1.8rem;">Send a Message</h2>
+        <form id="contact-form" style="display:flex;flex-direction:column;gap:16px;">
+          <input type="text"  id="cf-name"    placeholder="Full Name"          required style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:14px 18px;color:white;font-size:1rem;outline:none;">
+          <input type="email" id="cf-email"   placeholder="Email Address"      required style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:14px 18px;color:white;font-size:1rem;outline:none;">
+          <input type="text"  id="cf-subject" placeholder="Subject"            required style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:14px 18px;color:white;font-size:1rem;outline:none;">
+          <textarea           id="cf-message" placeholder="Your message…" rows="5" required style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:14px 18px;color:white;font-size:1rem;outline:none;resize:vertical;font-family:inherit;"></textarea>
+          <button type="submit" class="course-btn" style="padding:16px;" data-i18n="send_message">Send Message</button>
+          <p id="cf-success" style="color:#22c55e;display:none;text-align:center;font-weight:700;">✅ Message sent! We'll be in touch within 24 hours.</p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/main.js"></script>
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.disabled = true; btn.textContent = 'Sending…';
+      setTimeout(() => {
+        btn.textContent = '✅ Sent!';
+        document.getElementById('cf-success').style.display = 'block';
+        this.reset();
+      }, 1200);
+    });
+  </script>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:14px;">Shehab Academy</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">
+          Building the future of digital education — one learner at a time.
+        </p>
+        <div class="footer-social">
+          <a href="https://twitter.com"  target="_blank" class="footer-social-link">𝕏</a>
+          <a href="https://linkedin.com" target="_blank" class="footer-social-link">in</a>
+          <a href="https://facebook.com" target="_blank" class="footer-social-link">📘</a>
+          <a href="https://youtube.com"  target="_blank" class="footer-social-link">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_learn">Learn</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Courses</a>
+        <a href="pricing.html"      data-i18n-nav="nav_pricing">Pricing</a>
+        <a href="blog.html"         data-i18n-nav="nav_blog">Blog</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Student Reviews</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_platform">Platform</h4>
+        <a href="about.html"    data-i18n-nav="nav_about">About Us</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Contact</a>
+        <a href="docs.html"     data-i18n-nav="nav_docs">Documentation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">Student Dashboard</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_start">Get Started</h4>
+        <a href="courses.html"  data-i18n-nav="nav_courses">Browse Courses</a>
+        <a href="pricing.html"  data-i18n-nav="nav_pricing">View Plans</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Book Consultation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">My Dashboard</a>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <span data-i18n="footer_rights">© 2025 Shehab Academy. All rights reserved.</span>
+        <span style="color:var(--muted);font-size:13px;">Built with ❤️ for the next generation of learners.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Track your learning progress, certificates, achievements and upcoming lessons.">
+  <meta name="keywords" content="online learning, programming, AI, cybersecurity, web development, coding courses">
+  <meta name="author" content="Shehab Academy">
+  <meta property="og:title" content="Student Dashboard | Shehab Academy">
+  <meta property="og:description" content="Track your learning progress, certificates, achievements and upcoming lessons.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Student Dashboard | Shehab Academy">
+  <title>Student Dashboard | Shehab Academy</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/premium.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+                  <ul class="nav-links">
+        <li><a href="index.html"     data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html"   data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="dashboard.html" data-i18n-nav="nav_dashboard">Dashboard</a></li>
+        <li><a href="contact.html"   data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard-layout">
+
+    <!-- ═══ SIDEBAR ═══ -->
+    <aside class="dash-sidebar">
+      <div class="dash-profile">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="Ahmed" class="dash-avatar">
+        <div class="dash-name">Ahmed Hassan</div>
+        <div class="dash-email">ahmed@example.com</div>
+        <span class="dash-level">⭐ Pro Member</span>
+      </div>
+
+      <nav class="dash-nav">
+        <div class="dash-nav-label">Main</div>
+        <a class="dash-nav-item active" href="dashboard.html">
+          <span class="nav-icon">📊</span> Dashboard
+        </a>
+        <a class="dash-nav-item" href="courses.html">
+          <span class="nav-icon">📚</span> My Courses
+        </a>
+        <a class="dash-nav-item" href="certificate.html">
+          <span class="nav-icon">🏆</span> Certificates
+        </a>
+        <a class="dash-nav-item" href="dashboard.html">
+          <span class="nav-icon">📅</span> Schedule
+        </a>
+
+        <div class="dash-nav-label" style="margin-top:16px;">Learning</div>
+        <a class="dash-nav-item" href="courses.html">
+          <span class="nav-icon">🔖</span> Bookmarks
+        </a>
+        <a class="dash-nav-item" href="blog.html">
+          <span class="nav-icon">📝</span> Notes
+        </a>
+        <a class="dash-nav-item" href="dashboard.html">
+          <span class="nav-icon">🔔</span> Notifications
+          <span class="dash-nav-badge">3</span>
+        </a>
+
+        <div class="dash-nav-label" style="margin-top:16px;">Account</div>
+        <a class="dash-nav-item" href="contact.html">
+          <span class="nav-icon">⚙️</span> Settings
+        </a>
+        <a class="dash-nav-item" href="pricing.html">
+          <span class="nav-icon">💳</span> Billing
+        </a>
+        <a class="dash-nav-item" href="index.html">
+          <span class="nav-icon">🚪</span> Back to Site
+        </a>
+      </nav>
+    </aside>
+
+    <!-- ═══ MAIN ═══ -->
+    <main class="dash-main">
+
+      <!-- Welcome -->
+      <div class="dash-welcome">
+        <div>
+          <h1>Good morning, Ahmed 👋</h1>
+          <p>You have 2 lessons scheduled today. Keep up the great work!</p>
+        </div>
+        <div class="dash-welcome-actions">
+          <a href="courses.html" class="dash-btn-outline">Browse Courses</a>
+          <a href="course.html?id=0" class="dash-btn-primary">Continue Learning</a>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="dash-stats-grid">
+        <div class="dash-stat-card blue">
+          <div class="dash-stat-icon">📚</div>
+          <div class="dash-stat-value">6</div>
+          <div class="dash-stat-label">Enrolled Courses</div>
+          <div class="dash-stat-change up">↑ 2 this month</div>
+        </div>
+        <div class="dash-stat-card gold">
+          <div class="dash-stat-icon">✅</div>
+          <div class="dash-stat-value">3</div>
+          <div class="dash-stat-label">Completed Courses</div>
+          <div class="dash-stat-change up">↑ 1 this week</div>
+        </div>
+        <div class="dash-stat-card pink">
+          <div class="dash-stat-icon">🏆</div>
+          <div class="dash-stat-value">3</div>
+          <div class="dash-stat-label">Certificates Earned</div>
+          <div class="dash-stat-change up">↑ 1 new</div>
+        </div>
+        <div class="dash-stat-card cyan">
+          <div class="dash-stat-icon">⏱️</div>
+          <div class="dash-stat-value">142h</div>
+          <div class="dash-stat-label">Learning Hours</div>
+          <div class="dash-stat-change up">↑ 8h this week</div>
+        </div>
+      </div>
+
+      <!-- Continue Learning + Upcoming -->
+      <div class="dash-grid-3">
+
+        <div class="dash-card">
+          <div class="dash-card-title">Continue Learning <a href="courses.html">View All</a></div>
+
+          <div class="continue-course">
+            <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=200&auto=format&fit=crop" alt="Course Image" class="continue-thumb">
+            <div class="continue-info">
+              <div class="continue-title">Python Fundamentals</div>
+              <div class="continue-meta">Chapter 5 of 7 · Functions & Modules</div>
+              <div class="progress-bar"><div class="progress-fill" style="width:68%"></div></div>
+            </div>
+            <div class="continue-pct">68%</div>
+          </div>
+
+          <div class="continue-course">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=200&auto=format&fit=crop" alt="Course Image" class="continue-thumb">
+            <div class="continue-info">
+              <div class="continue-title">AI & Machine Learning</div>
+              <div class="continue-meta">Chapter 2 of 6 · Data Preprocessing</div>
+              <div class="progress-bar"><div class="progress-fill" style="width:28%"></div></div>
+            </div>
+            <div class="continue-pct">28%</div>
+          </div>
+
+          <div class="continue-course">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=200&auto=format&fit=crop" alt="Course Image" class="continue-thumb">
+            <div class="continue-info">
+              <div class="continue-title">Modern JavaScript</div>
+              <div class="continue-meta">Chapter 4 of 5 · Fetch API & AJAX</div>
+              <div class="progress-bar"><div class="progress-fill" style="width:82%"></div></div>
+            </div>
+            <div class="continue-pct">82%</div>
+          </div>
+
+        </div>
+
+        <div class="dash-card">
+          <div class="dash-card-title">Upcoming Lessons</div>
+
+          <div class="upcoming-item">
+            <div class="upcoming-date"><div class="day">12</div><div class="mon">JUN</div></div>
+            <div class="upcoming-info">
+              <div class="upcoming-title">Python — OOP Deep Dive</div>
+              <div class="upcoming-sub">Dr. Ahmed Shehab</div>
+            </div>
+            <div class="upcoming-time">9:00 PM</div>
+          </div>
+
+          <div class="upcoming-item">
+            <div class="upcoming-date"><div class="day">13</div><div class="mon">JUN</div></div>
+            <div class="upcoming-info">
+              <div class="upcoming-title">AI Live Q&A Session</div>
+              <div class="upcoming-sub">Dr. Sara Khalil</div>
+            </div>
+            <div class="upcoming-time">7:00 PM</div>
+          </div>
+
+          <div class="upcoming-item">
+            <div class="upcoming-date"><div class="day">15</div><div class="mon">JUN</div></div>
+            <div class="upcoming-info">
+              <div class="upcoming-title">JavaScript Final Project</div>
+              <div class="upcoming-sub">Dr. Ahmed Shehab</div>
+            </div>
+            <div class="upcoming-time">8:00 PM</div>
+          </div>
+
+          <div class="upcoming-item">
+            <div class="upcoming-date"><div class="day">17</div><div class="mon">JUN</div></div>
+            <div class="upcoming-info">
+              <div class="upcoming-title">Cyber Security — Kali Linux</div>
+              <div class="upcoming-sub">Omar Farouk</div>
+            </div>
+            <div class="upcoming-time">10:00 PM</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Notifications + Calendar -->
+      <div class="dash-grid-2">
+
+        <div class="dash-card">
+          <div class="dash-card-title">Notifications <span class="dash-nav-badge" style="margin-left:8px;">3</span></div>
+
+          <div class="notif-item">
+            <div class="notif-dot gold"></div>
+            <div>
+              <div class="notif-text"><strong>New certificate available!</strong> You completed Modern JavaScript.</div>
+              <div class="notif-time">2 hours ago</div>
+            </div>
+          </div>
+          <div class="notif-item">
+            <div class="notif-dot blue"></div>
+            <div>
+              <div class="notif-text"><strong>Dr. Ahmed Shehab</strong> replied to your question in Python Chapter 4.</div>
+              <div class="notif-time">5 hours ago</div>
+            </div>
+          </div>
+          <div class="notif-item">
+            <div class="notif-dot pink"></div>
+            <div>
+              <div class="notif-text"><strong>Live session tomorrow</strong> — AI & Machine Learning Q&A at 7 PM.</div>
+              <div class="notif-time">1 day ago</div>
+            </div>
+          </div>
+          <div class="notif-item">
+            <div class="notif-dot blue"></div>
+            <div>
+              <div class="notif-text">New course added: <strong>Robotics & IoT Systems</strong> — available in your library.</div>
+              <div class="notif-time">3 days ago</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-card">
+          <div class="dash-card-title">Learning Calendar — June 2025</div>
+          <div style="margin-bottom:16px;">
+            <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:8px;">
+              <div style="text-align:center;font-size:10px;font-weight:700;color:var(--muted);">S</div>
+              <div style="text-align:center;font-size:10px;font-weight:700;color:var(--muted);">M</div>
+              <div style="text-align:center;font-size:10px;font-weight:700;color:var(--muted);">T</div>
+              <div style="text-align:center;font-size:10px;font-weight:700;color:var(--muted);">W</div>
+              <div style="text-align:center;font-size:10px;font-weight:700;color:var(--muted);">T</div>
+              <div style="text-align:center;font-size:10px;font-weight:700;color:var(--muted);">F</div>
+              <div style="text-align:center;font-size:10px;font-weight:700;color:var(--muted);">S</div>
+            </div>
+            <div class="calendar-strip">
+              <!-- Week 1 -->
+              <div class="cal-day"><div class="cal-day-num past" style="color:transparent">0</div></div>
+              <div class="cal-day"><div class="cal-day-num past">2</div></div>
+              <div class="cal-day"><div class="cal-day-num has-lesson">3</div></div>
+              <div class="cal-day"><div class="cal-day-num past">4</div></div>
+              <div class="cal-day"><div class="cal-day-num has-lesson">5</div></div>
+              <div class="cal-day"><div class="cal-day-num past">6</div></div>
+              <div class="cal-day"><div class="cal-day-num past">7</div></div>
+              <!-- Week 2 -->
+              <div class="cal-day"><div class="cal-day-num past">8</div></div>
+              <div class="cal-day"><div class="cal-day-num past">9</div></div>
+              <div class="cal-day"><div class="cal-day-num today">10</div></div>
+              <div class="cal-day"><div class="cal-day-num">11</div></div>
+              <div class="cal-day"><div class="cal-day-num has-lesson">12</div></div>
+              <div class="cal-day"><div class="cal-day-num has-lesson">13</div></div>
+              <div class="cal-day"><div class="cal-day-num">14</div></div>
+              <!-- Week 3 -->
+              <div class="cal-day"><div class="cal-day-num has-lesson">15</div></div>
+              <div class="cal-day"><div class="cal-day-num">16</div></div>
+              <div class="cal-day"><div class="cal-day-num has-lesson">17</div></div>
+              <div class="cal-day"><div class="cal-day-num">18</div></div>
+              <div class="cal-day"><div class="cal-day-num">19</div></div>
+              <div class="cal-day"><div class="cal-day-num">20</div></div>
+              <div class="cal-day"><div class="cal-day-num">21</div></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:16px;font-size:12px;color:var(--muted);">
+            <div style="display:flex;align-items:center;gap:6px;"><div style="width:10px;height:10px;border-radius:50%;background:var(--primary);"></div> Today</div>
+            <div style="display:flex;align-items:center;gap:6px;"><div style="width:10px;height:10px;border-radius:50%;background:rgba(255,215,0,0.4);"></div> Lesson</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Achievements -->
+      <div class="dash-card" style="margin-bottom:28px;">
+        <div class="dash-card-title">Achievements & Badges <a href="dashboard.html">View All</a></div>
+        <div class="achievement-grid">
+          <div class="achievement-item">
+            <div class="achievement-badge">🔥</div>
+            <div class="achievement-name">7-Day Streak</div>
+            <div class="achievement-desc">Learned 7 days in a row</div>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-badge">🐍</div>
+            <div class="achievement-name">Python Pro</div>
+            <div class="achievement-desc">Completed Python course</div>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-badge">⚡</div>
+            <div class="achievement-name">Fast Learner</div>
+            <div class="achievement-desc">10 lessons in one day</div>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-badge">💬</div>
+            <div class="achievement-name">Contributor</div>
+            <div class="achievement-desc">50 forum posts</div>
+          </div>
+          <div class="achievement-item locked">
+            <div class="achievement-badge">🏆</div>
+            <div class="achievement-name">Champion</div>
+            <div class="achievement-desc">Complete 5 courses</div>
+          </div>
+          <div class="achievement-item locked">
+            <div class="achievement-badge">🌍</div>
+            <div class="achievement-name">Polyglot</div>
+            <div class="achievement-desc">Use 3 languages</div>
+          </div>
+          <div class="achievement-item locked">
+            <div class="achievement-badge">🤖</div>
+            <div class="achievement-name">AI Master</div>
+            <div class="achievement-desc">Complete AI track</div>
+          </div>
+          <div class="achievement-item locked">
+            <div class="achievement-badge">🔐</div>
+            <div class="achievement-name">Hacker</div>
+            <div class="achievement-desc">Complete Cyber course</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificates -->
+      <div class="dash-card" style="margin-bottom:28px;">
+        <div class="dash-card-title">My Certificates <a href="certificate.html">View All</a></div>
+        <div class="cert-mini-card">
+          <div class="cert-mini-icon">🏆</div>
+          <div class="cert-mini-info">
+            <div class="cert-mini-title">Modern JavaScript</div>
+            <div class="cert-mini-date">Issued: November 10, 2024 · ID: SA-2024-001</div>
+          </div>
+          <button class="cert-mini-btn" onclick="location.href='certificate.html'">View</button>
+        </div>
+        <div class="cert-mini-card">
+          <div class="cert-mini-icon">🏆</div>
+          <div class="cert-mini-info">
+            <div class="cert-mini-title">Python Fundamentals</div>
+            <div class="cert-mini-date">Issued: October 5, 2024 · ID: SA-2024-002</div>
+          </div>
+          <button class="cert-mini-btn" onclick="location.href='certificate.html'">View</button>
+        </div>
+        <div class="cert-mini-card">
+          <div class="cert-mini-icon">🏆</div>
+          <div class="cert-mini-info">
+            <div class="cert-mini-title">Cyber Security Basics</div>
+            <div class="cert-mini-date">Issued: September 20, 2024 · ID: SA-2024-003</div>
+          </div>
+          <button class="cert-mini-btn" onclick="location.href='certificate.html'">View</button>
+        </div>
+      </div>
+
+      <!-- Recommended -->
+      <div class="dash-card">
+        <div class="dash-card-title">Recommended For You <a href="courses.html">Browse All</a></div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+          <div class="course-card show" style="cursor:pointer" onclick="location.href='course-detail.html'">
+            <div class="course-image"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=400&auto=format&fit=crop" alt="Course Image" loading="lazy"><span class="course-badge">Intermediate</span></div>
+            <div class="course-content"><span class="course-level">AI</span><h3 style="font-size:1rem;">AI & Machine Learning</h3><div class="course-meta"><span>⏳ 40h</span><span>⭐ 4.9</span></div></div>
+          </div>
+          <div class="course-card show" style="cursor:pointer" onclick="location.href='course-detail.html'">
+            <div class="course-image"><img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=400&auto=format&fit=crop" alt="Course Image" loading="lazy"><span class="course-badge">Intermediate</span></div>
+            <div class="course-content"><span class="course-level">Web Dev</span><h3 style="font-size:1rem;">React.js Mastery</h3><div class="course-meta"><span>⏳ 36h</span><span>⭐ 4.8</span></div></div>
+          </div>
+          <div class="course-card show" style="cursor:pointer" onclick="location.href='course-detail.html'">
+            <div class="course-image"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=400&auto=format&fit=crop" alt="Course Image" loading="lazy"><span class="course-badge">Advanced</span></div>
+            <div class="course-content"><span class="course-level">Robotics</span><h3 style="font-size:1rem;">Robotics & IoT</h3><div class="course-meta"><span>⏳ 38h</span><span>⭐ 4.8</span></div></div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/premium.js"></script>
+</body>
+</html>

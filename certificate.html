@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Download and verify your course completion certificate from Shehab Academy.">
+  <meta name="keywords" content="online learning, programming, AI, cybersecurity, web development, coding courses">
+  <meta name="author" content="Shehab Academy">
+  <meta property="og:title" content="Certificate | Shehab Academy">
+  <meta property="og:description" content="Download and verify your course completion certificate from Shehab Academy.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Certificate | Shehab Academy">
+  <title>Certificate | Shehab Academy</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/premium.css">
+  <style>
+    @media print {
+      .header, .certificate-actions, .no-print { display: none !important; }
+      body { background: #fff !important; }
+      .certificate-doc {
+        border: 2px solid #d4af37 !important;
+        box-shadow: none !important;
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .cert-student-name, .cert-main-title, .cert-logo,
+      .cert-course-name { color: #1a1a1a !important; -webkit-text-fill-color: #1a1a1a !important; }
+      .cert-footer-value, .cert-presented, .cert-completion-text,
+      .cert-title-line, .cert-footer-label { color: #555 !important; }
+      .cert-verify-badge { background: #e8f5e9 !important; border-color: #4caf50 !important; color: #2e7d32 !important; }
+      .certificate-page { padding: 20px 0 !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+                  <ul class="nav-links">
+        <li><a href="index.html"     data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html"   data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="dashboard.html" data-i18n-nav="nav_dashboard">Dashboard</a></li>
+        <li><a href="contact.html"   data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="certificate-page">
+    <div class="container">
+      <div class="certificate-wrapper">
+
+        <!-- Actions -->
+        <div class="certificate-actions no-print">
+          <button class="cert-action-btn share" onclick="shareCert()">
+            🔗 Share Certificate
+          </button>
+          <button class="cert-action-btn download" onclick="window.print()">
+            ⬇ Download Certificate
+          </button>
+        </div>
+
+        <!-- Certificate Document -->
+        <div class="certificate-doc" id="certificate-doc">
+
+          <!-- Decorative corners -->
+          <div class="cert-corner tl"></div>
+          <div class="cert-corner tr"></div>
+          <div class="cert-corner bl"></div>
+          <div class="cert-corner br"></div>
+
+          <!-- Watermark -->
+          <div class="cert-watermark">SA</div>
+
+          <!-- Header -->
+          <div class="cert-header">
+            <div class="cert-logo">✦ Shehab Academy ✦</div>
+            <div class="cert-title-line">CERTIFICATE OF COMPLETION</div>
+          </div>
+
+          <!-- Divider -->
+          <div class="cert-divider">
+            <div class="cert-divider-line"></div>
+            <span class="cert-divider-icon">✦</span>
+            <div class="cert-divider-line"></div>
+          </div>
+
+          <!-- Body -->
+          <div class="cert-body">
+            <div class="cert-presented">This certificate is proudly presented to</div>
+            <div class="cert-student-name" id="cert-name">Ahmed Hassan</div>
+            <div class="cert-completion-text">for the successful completion of the course</div>
+            <div class="cert-course-name" id="cert-course">Python Fundamentals</div>
+
+            <div style="display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-bottom:16px;">
+              <div style="text-align:center;">
+                <div style="font-size:11px;color:var(--muted);letter-spacing:1px;margin-bottom:4px;">DURATION</div>
+                <div style="font-weight:700;font-size:15px;">24 Hours</div>
+              </div>
+              <div style="text-align:center;">
+                <div style="font-size:11px;color:var(--muted);letter-spacing:1px;margin-bottom:4px;">SCORE</div>
+                <div style="font-weight:700;font-size:15px;color:var(--neon-gold);">98%</div>
+              </div>
+              <div style="text-align:center;">
+                <div style="font-size:11px;color:var(--muted);letter-spacing:1px;margin-bottom:4px;">GRADE</div>
+                <div style="font-weight:700;font-size:15px;color:var(--primary);">Distinction</div>
+              </div>
+            </div>
+
+            <div class="cert-verify-badge">
+              ✅ Verified Certificate · blockchain-secured
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div class="cert-divider">
+            <div class="cert-divider-line"></div>
+            <span class="cert-divider-icon">✦</span>
+            <div class="cert-divider-line"></div>
+          </div>
+
+          <!-- Footer -->
+          <div class="cert-footer">
+            <div class="cert-footer-item">
+              <div class="cert-footer-label">DATE OF COMPLETION</div>
+              <div class="cert-footer-value" id="cert-date">November 10, 2024</div>
+            </div>
+            <div class="cert-footer-item">
+              <div class="cert-footer-label">INSTRUCTOR</div>
+              <div class="cert-footer-value cert-signature">Dr. Ahmed Shehab</div>
+            </div>
+            <div class="cert-footer-item">
+              <div class="cert-footer-label">ISSUED BY</div>
+              <div class="cert-footer-value">Shehab Academy</div>
+            </div>
+          </div>
+
+          <!-- Certificate ID -->
+          <div class="cert-id-bar">
+            <span>Certificate ID: <strong id="cert-id">SA-2024-PY-001-AH</strong></span>
+            <span>Verify at: <strong>shehabacademy.com/verify</strong></span>
+          </div>
+
+        </div><!-- /certificate-doc -->
+
+        <!-- Verification Section -->
+        <div class="no-print" style="margin-top:32px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:28px;">
+          <h3 style="font-size:1.1rem;margin-bottom:20px;display:flex;align-items:center;gap:8px;">
+            🔍 Verify This Certificate
+          </h3>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <input type="text" id="verify-input" value="SA-2024-PY-001-AH"
+              style="flex:1;min-width:240px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px 16px;color:var(--text);font-size:14px;outline:none;">
+            <button onclick="verifyCert()" style="padding:12px 24px;background:linear-gradient(135deg,var(--primary),var(--neon-cyan));border:none;border-radius:10px;color:#000;font-weight:700;cursor:pointer;">
+              Verify
+            </button>
+          </div>
+          <div id="verify-result" style="margin-top:14px;display:none;padding:12px 16px;border-radius:10px;background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);color:#22c55e;font-size:14px;font-weight:600;">
+            ✅ Certificate verified — Issued to Ahmed Hassan on November 10, 2024
+          </div>
+        </div>
+
+        <!-- Share Options -->
+        <div class="no-print" style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="https://www.linkedin.com" target="_blank" style="display:flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;background:rgba(10,102,194,0.1);border:1px solid rgba(10,102,194,0.25);color:#0a66c2;font-weight:700;font-size:13px;text-decoration:none;transition:var(--t);">
+            in Add to LinkedIn Profile
+          </a>
+          <a href="dashboard.html" style="display:flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:var(--text);font-weight:700;font-size:13px;text-decoration:none;transition:var(--t);">
+            ← Back to Dashboard
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/premium.js"></script>
+  <script>
+    function verifyCert() {
+      const val = document.getElementById('verify-input').value.trim().toUpperCase();
+      const res = document.getElementById('verify-result');
+      if (val === 'SA-2024-PY-001-AH') {
+        res.style.display = 'block';
+        res.style.background = 'rgba(34,197,94,0.1)';
+        res.style.borderColor = 'rgba(34,197,94,0.3)';
+        res.style.color = '#22c55e';
+        res.textContent = '✅ Certificate verified — Issued to Ahmed Hassan on November 10, 2024';
+      } else {
+        res.style.display = 'block';
+        res.style.background = 'rgba(239,68,68,0.1)';
+        res.style.borderColor = 'rgba(239,68,68,0.3)';
+        res.style.color = '#ef4444';
+        res.textContent = '❌ Certificate not found. Please check the ID and try again.';
+      }
+    }
+    function shareCert() {
+      if (navigator.share) {
+        navigator.share({ title: 'My Certificate — Shehab Academy', url: window.location.href });
+      } else {
+        navigator.clipboard.writeText(window.location.href);
+        alert('Certificate link copied to clipboard!');
+      }
+    }
+  </script>
+</body>
+</html>

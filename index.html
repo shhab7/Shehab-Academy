@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn programming, AI, web development, cybersecurity and robotics. Join 25000+ students worldwide.">
+  <meta name="keywords" content="online learning, programming, AI, cybersecurity, web development, coding courses">
+  <meta name="author" content="Shehab Academy">
+  <meta property="og:title" content="Shehab Academy — Learn Programming, AI & Cybersecurity">
+  <meta property="og:description" content="Learn programming, AI, web development, cybersecurity and robotics. Join 25000+ students worldwide.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shehab Academy — Learn Programming, AI & Cybersecurity">
+  <title>Shehab Academy — Learn Programming, AI & Cybersecurity</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/premium.css">
+</head>
+<body>
+
+  <!-- VIDEO BACKGROUND -->
+  <video class="hero-video" autoplay muted loop playsinline onerror="this.style.display='none'">
+    <source src="./assets/hero-video.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html"   data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html" data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="blog.html"    data-i18n-nav="nav_blog">Blog</a></li>
+        <li><a href="pricing.html" data-i18n-nav="nav_pricing">Pricing</a></li>
+        <li><a href="about.html"   data-i18n-nav="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main role="main">
+
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="container hero-content">
+        <h1 class="hero-title" data-i18n="hero_title">Learn The Future Of Technology</h1>
+        <p  class="hero-text"  data-i18n="hero_text">
+          Explore programming, AI, web development, and cybersecurity.
+        </p>
+        <div class="hero-buttons">
+          <a href="courses.html" class="primary-btn"   data-i18n="hero_explore">Explore Courses</a>
+          <a href="about.html"   class="secondary-btn" data-i18n="hero_who">Who We Are</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="25000" data-suffix="+">0</h3>
+            <p class="stat-text" data-i18n="stats_students">Active Students</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="120" data-suffix="+">0</h3>
+            <p class="stat-text" data-i18n="stats_courses">Professional Courses</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="49" data-prefix="4." data-suffix="★">0</h3>
+            <p class="stat-text" data-i18n="stats_rating">Student Rating</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="15" data-suffix="+">0</h3>
+            <p class="stat-text" data-i18n="stats_categories">Learning Categories</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="categories_title">Explore Categories</h2>
+        </div>
+        <div class="categories-grid">
+          <div class="category-card">
+            <div class="category-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript, React, and modern web systems.</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <p>Machine learning, neural networks, and AI systems.</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">🔐</div>
+            <h3>Cyber Security</h3>
+            <p>Ethical hacking, penetration testing, and digital protection.</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">🚀</div>
+            <h3>Robotics & Future Tech</h3>
+            <p>Arduino, Raspberry Pi, IoT, and automation systems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+      <div class="container">
+        <div class="search-box search-enhanced">
+          <input type="text" id="search-input"
+                 data-i18n-ph="search_ph"
+                 placeholder="Search courses…">
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR COURSES -->
+    <section class="courses-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="popular_title">Popular Courses</h2>
+        </div>
+        <div id="courses-grid" class="courses-grid"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="padding:60px 0 80px;text-align:center;">
+      <div class="container" style="max-width:640px;">
+        <h2 style="font-size:2rem;margin-bottom:16px;">Start Your Learning Journey Today</h2>
+        <p style="color:var(--muted);margin-bottom:32px;">
+          Join 25,000+ students already mastering the skills of tomorrow.
+        </p>
+        <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;">
+          <a href="courses.html" class="primary-btn" data-i18n="hero_explore">Explore Courses</a>
+          <a href="dashboard.html" class="secondary-btn" data-i18n="nav_dashboard">My Dashboard</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:14px;">Shehab Academy</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">
+          Building the future of digital education — one learner at a time.
+        </p>
+        <div class="footer-social">
+          <a href="https://twitter.com"  target="_blank" class="footer-social-link">𝕏</a>
+          <a href="https://linkedin.com" target="_blank" class="footer-social-link">in</a>
+          <a href="https://facebook.com" target="_blank" class="footer-social-link">📘</a>
+          <a href="https://youtube.com"  target="_blank" class="footer-social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_learn">Learn</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Courses</a>
+        <a href="pricing.html"      data-i18n-nav="nav_pricing">Pricing</a>
+        <a href="blog.html"         data-i18n-nav="nav_blog">Blog</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Student Reviews</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_platform">Platform</h4>
+        <a href="about.html"     data-i18n-nav="nav_about">About Us</a>
+        <a href="contact.html"   data-i18n-nav="nav_contact">Contact</a>
+        <a href="docs.html"      data-i18n-nav="nav_docs">Documentation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">Student Dashboard</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_start">Get Started</h4>
+        <a href="courses.html"  data-i18n-nav="nav_courses">Browse Courses</a>
+        <a href="pricing.html"  data-i18n-nav="nav_pricing">View Plans</a>
+        <a href="contact.html"  data-i18n-nav="nav_contact">Book Consultation</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">My Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <span data-i18n="footer_rights">© 2025 Shehab Academy. All rights reserved.</span>
+        <span style="color:var(--muted);font-size:13px;">Built with ❤️ for the next generation of learners.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS — order matters -->
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/premium.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing | Shehab Academy</title>
+  <meta name="description" content="Simple, transparent pricing. Start free, upgrade anytime.">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/premium.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Shehab Academy</div>
+      <div id="lang-switcher"></div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html"   data-i18n-nav="nav_home">Home</a></li>
+        <li><a href="courses.html" data-i18n-nav="nav_courses">Courses</a></li>
+        <li><a href="blog.html"    data-i18n-nav="nav_blog">Blog</a></li>
+        <li><a href="pricing.html" data-i18n-nav="nav_pricing">Pricing</a></li>
+        <li><a href="about.html"   data-i18n-nav="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n-nav="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main role="main">
+
+    <!-- HERO -->
+    <section class="pricing-hero">
+      <div class="container">
+        <span class="small-title">SIMPLE PRICING</span>
+        <h1 data-i18n="pricing_title">Choose Your Learning Path</h1>
+        <p style="color:var(--muted);font-size:1.1rem;max-width:520px;margin:0 auto 36px;">
+          Invest in your future. Cancel anytime. 30-day money-back guarantee.
+        </p>
+        <div class="pricing-toggle" id="billing-toggle">
+          <button class="pricing-toggle-btn active" data-billing="monthly" data-i18n="pricing_monthly">Monthly</button>
+          <button class="pricing-toggle-btn" data-billing="yearly">Annual <span style="color:var(--neon-gold);font-size:11px;">Save 40%</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section style="padding:0 0 80px;">
+      <div class="container">
+        <div class="pricing-grid reveal">
+
+          <!-- BASIC -->
+          <div class="pricing-card">
+            <div class="pricing-plan-name">Basic</div>
+            <div class="pricing-amount" id="price-basic"><sup>$</sup>19<span class="period">/mo</span></div>
+            <p class="pricing-desc">Perfect for beginners exploring programming and building foundational skills.</p>
+            <ul class="pricing-features">
+              <li><span class="feat-check">✓</span> Access to 30+ courses</li>
+              <li><span class="feat-check">✓</span> HD video quality</li>
+              <li><span class="feat-check">✓</span> Mobile & desktop access</li>
+              <li><span class="feat-check">✓</span> Community forum</li>
+              <li><span class="feat-check">✓</span> Basic certificates</li>
+              <li class="disabled"><span class="feat-x">✗</span> Live sessions</li>
+              <li class="disabled"><span class="feat-x">✗</span> 1-on-1 mentoring</li>
+              <li class="disabled"><span class="feat-x">✗</span> Career support</li>
+            </ul>
+            <a href="contact.html" class="pricing-cta outline">Start Free Trial</a>
+          </div>
+
+          <!-- PRO -->
+          <div class="pricing-card featured reveal">
+            <div class="pricing-popular">⭐ Most Popular</div>
+            <div class="pricing-plan-name">Pro</div>
+            <div class="pricing-amount" id="price-pro"><sup>$</sup>49<span class="period">/mo</span></div>
+            <p class="pricing-desc">For serious learners who want full access, live sessions, and real career support.</p>
+            <ul class="pricing-features">
+              <li><span class="feat-check">✓</span> Access to ALL 120+ courses</li>
+              <li><span class="feat-check">✓</span> 4K video quality</li>
+              <li><span class="feat-check">✓</span> Mobile & desktop access</li>
+              <li><span class="feat-check">✓</span> Priority community</li>
+              <li><span class="feat-check">✓</span> Verified certificates</li>
+              <li><span class="feat-check">✓</span> Weekly live sessions</li>
+              <li><span class="feat-check">✓</span> Monthly 1-on-1 mentoring</li>
+              <li><span class="feat-check">✓</span> Career support & CV review</li>
+            </ul>
+            <a href="contact.html" class="pricing-cta solid">Get Pro — $49/mo</a>
+          </div>
+
+          <!-- ENTERPRISE -->
+          <div class="pricing-card reveal">
+            <div class="pricing-plan-name">Enterprise</div>
+            <div class="pricing-amount"><span style="font-size:1.8rem;color:var(--neon-gold);">Custom</span></div>
+            <p class="pricing-desc">For teams and organizations training multiple members at scale.</p>
+            <ul class="pricing-features">
+              <li><span class="feat-check">✓</span> Everything in Pro</li>
+              <li><span class="feat-check">✓</span> Unlimited team seats</li>
+              <li><span class="feat-check">✓</span> Custom learning paths</li>
+              <li><span class="feat-check">✓</span> Dedicated account manager</li>
+              <li><span class="feat-check">✓</span> Analytics dashboard</li>
+              <li><span class="feat-check">✓</span> SSO & API access</li>
+              <li><span class="feat-check">✓</span> Priority support SLA</li>
+              <li><span class="feat-check">✓</span> Custom certificates</li>
+            </ul>
+            <a href="contact.html" class="pricing-cta outline">Contact Sales</a>
+          </div>
+
+        </div>
+
+        <!-- FAQ -->
+        <div class="pricing-faq reveal" style="max-width:720px;margin:0 auto;">
+          <h2 class="comparison-title" style="text-align:center;margin-bottom:32px;">Common Questions</h2>
+
+          <div class="accordion-item">
+            <button class="accordion-header open" onclick="toggleAccordion(this)">
+              <span>Can I cancel anytime?</span>
+              <i class="accordion-arrow">▼</i>
+            </button>
+            <div class="accordion-body open">
+              <div style="padding:16px 20px;color:var(--muted);font-size:14px;line-height:1.7;">
+                Yes. Cancel from your account settings at any time. You keep access until end of billing period. No fees.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span>Is there a free trial?</span>
+              <i class="accordion-arrow">▼</i>
+            </button>
+            <div class="accordion-body">
+              <div style="padding:16px 20px;color:var(--muted);font-size:14px;line-height:1.7;">
+                Yes — 7-day free trial on every plan. No credit card required to start.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span>Do certificates expire?</span>
+              <i class="accordion-arrow">▼</i>
+            </button>
+            <div class="accordion-body">
+              <div style="padding:16px 20px;color:var(--muted);font-size:14px;line-height:1.7;">
+                Never. All certificates are permanent. You keep them even after cancelling.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span>Can I switch plans?</span>
+              <i class="accordion-arrow">▼</i>
+            </button>
+            <div class="accordion-body">
+              <div style="padding:16px 20px;color:var(--muted);font-size:14px;line-height:1.7;">
+                Yes. Upgrade immediately, downgrade at next billing cycle.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="reveal" style="text-align:center;padding:60px 0 20px;">
+          <h2 style="font-size:2rem;margin-bottom:16px;">Not sure which plan? Talk to us.</h2>
+          <p style="color:var(--muted);margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">
+            Our team is happy to help you pick the right plan for your goals.
+          </p>
+          <a href="contact.html" class="enroll-btn" style="display:inline-block;width:auto;padding:16px 40px;">
+            Book a Free Consultation
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:14px;">Shehab Academy</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">Building the future of digital education — one learner at a time.</p>
+        <div class="footer-social">
+          <a href="https://twitter.com"  target="_blank" class="footer-social-link">𝕏</a>
+          <a href="https://linkedin.com" target="_blank" class="footer-social-link">in</a>
+          <a href="https://facebook.com" target="_blank" class="footer-social-link">📘</a>
+          <a href="https://youtube.com"  target="_blank" class="footer-social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_learn">Learn</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Courses</a>
+        <a href="pricing.html"      data-i18n-nav="nav_pricing">Pricing</a>
+        <a href="blog.html"         data-i18n-nav="nav_blog">Blog</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Student Reviews</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_platform">Platform</h4>
+        <a href="about.html"     data-i18n-nav="nav_about">About Us</a>
+        <a href="contact.html"   data-i18n-nav="nav_contact">Contact</a>
+        <a href="docs.html"      data-i18n-nav="nav_docs">Docs</a>
+        <a href="dashboard.html" data-i18n-nav="nav_dashboard">Dashboard</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_start">Get Started</h4>
+        <a href="courses.html"      data-i18n-nav="nav_courses">Browse Courses</a>
+        <a href="testimonials.html" data-i18n-nav="nav_reviews">Reviews</a>
+        <a href="contact.html"      data-i18n-nav="nav_contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <span data-i18n="footer_rights">© 2025 Shehab Academy. All rights reserved.</span>
+        <span style="color:var(--muted);font-size:13px;">Built with ❤️ for learners worldwide.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/data/courses.js"></script>
+  <script src="./js/data/blog.js"></script>
+  <script src="./js/modules/i18n.js"></script>
+  <script src="./js/modules/videoPlayer.js"></script>
+  <script src="./js/modules/modules.js"></script>
+  <script src="./js/modules/blogModule.js"></script>
+  <script src="./js/premium.js"></script>
+  <script src="./js/main.js"></script>
+  <script>
+    /* Billing toggle */
+    const prices = { monthly:{basic:'19',pro:'49'}, yearly:{basic:'11',pro:'29'} };
+    document.querySelectorAll('.pricing-toggle-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pricing-toggle-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const b = btn.dataset.billing;
+        document.getElementById('price-basic').innerHTML = `<sup>$</sup>${prices[b].basic}<span class="period">/mo</span>`;
+        document.getElementById('price-pro').innerHTML   = `<sup>$</sup>${prices[b].pro}<span class="period">/mo</span>`;
+      });
+    });
+  </script>
+</body>
+</html>
